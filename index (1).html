@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhur Electricals — Consultants & Engineers | Powering Progress Since 1999</title>
+  <meta name="description" content="Madhur Electricals (Consultants & Engineers), Nashik — 440V to 220kV HT/LT & EHV Substation Erection, Testing, Commissioning, Protection Relay Engineering & 24/7 O&M since 1999." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Obsidian Status Ribbon -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon-inner">
+      <div class="ribbon-left">
+        <span class="status-dot"></span>
+        <span><strong>24/7 EHV Substation O&amp;M Desk</strong> · 440V to 220kV Testing &amp; Commissioning</span>
+        <span class="ribbon-tag">GOVT. LIC: MC-13897</span>
+      </div>
+      <div class="ribbon-right">
+        <a href="tel:+919881100748" class="ribbon-link">+91 98811 00748</a>
+        <span>·</span>
+        <a href="tel:+917888033662" class="ribbon-link">+91 78880 33662</a>
+        <span>·</span>
+        <a href="mailto:madhurelectricals1@gmail.com" class="ribbon-link">madhurelectricals1@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Apple Frosted Glass Sticky Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="brand-mark">ME</div>
+        <div class="brand-text">
+          <span class="brand-name">Madhur Electricals</span>
+          <span class="brand-sub">Consultants &amp; Engineers · Est. 1999</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Overview</a>
+        <a href="#leadership" class="nav-link">Leadership</a>
+        <a href="#services" class="nav-link">Expertise</a>
+        <a href="#test-lab" class="nav-link">Test Lab (25)</a>
+        <a href="#workforce" class="nav-link">Team (62)</a>
+        <a href="#gallery" class="nav-link">Brochure Photos</a>
+        <a href="#clients" class="nav-link">Clients (28)</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Request Site Audit ↗</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <span class="brand-name">Madhur Electricals · Nashik</span>
+      <button class="mobile-menu-btn" id="drawerCloseBtn" style="display:inline-flex;">✕</button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#home" class="drawer-link">Overview</a>
+      <a href="#leadership" class="drawer-link">Leadership &amp; Vision</a>
+      <a href="#services" class="drawer-link">Core Expertise</a>
+      <a href="#test-lab" class="drawer-link">25 Calibrated Test Kits</a>
+      <a href="#workforce" class="drawer-link">62-Member Workforce</a>
+      <a href="#gallery" class="drawer-link">Circular Brochure Photos</a>
+      <a href="#clients" class="drawer-link">28 Client References</a>
+      <a href="#contact" class="drawer-link">Compliance &amp; Contact</a>
+    </nav>
+  </div>
+
+  <!-- HERO SECTION -->
+  <main id="home">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <!-- Hero Left Column -->
+        <div>
+          <div class="eyebrow-pill">
+            <span class="dot"></span>
+            <span>NASHIK, MAHARASHTRA · POWERING PROGRESS SINCE 1999</span>
+          </div>
+
+          <h1 class="hero-title">
+            Precision testing.<br />
+            Resilient grids.<br />
+            <span class="accent">Uncompromising safety.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Pioneering the safe and sustainable advancement of power infrastructure from <strong>440V LT panels to 220kV EHV substations</strong> through specialized testing, IEC 61850 protection relay engineering, retrofitting, and 24/7 operation &amp; maintenance.
+          </p>
+
+          <!-- Omni Search Bar -->
+          <div class="hero-search-bar">
+            <span>🔍</span>
+            <input type="text" id="heroOmniSearch" placeholder="Search services, 25 test kits (e.g. 100kV BDV, Megger, IEC 61850) or clients..." />
+          </div>
+          <div class="search-results-dropdown" id="heroSearchDropdown"></div>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-primary">Discuss Your Substation Project ↗</a>
+            <a href="#services" class="btn btn-secondary">Explore 440V–220kV Capabilities</a>
+          </div>
+
+          <!-- Interactive Voltage Tier Selector -->
+          <div class="voltage-spectrum" id="voltageSpectrum">
+            <button class="voltage-pill active" data-tier="lt">440V – 1.1kV LT</button>
+            <button class="voltage-pill" data-tier="ht">11kV – 33kV HT</button>
+            <button class="voltage-pill" data-tier="ehv">132kV – 220kV EHV</button>
+          </div>
+          <p class="voltage-desc" id="voltageDesc">
+            440V – 1.1kV Low Tension: ACB overhauling, MCC/PCC/APFC/PDB/LDB/DCDB testing, ABB Ekip &amp; Siemens Sentron WL diagnostics.
+          </p>
+        </div>
+
+        <!-- Hero Right Column: Circular Orbital Stage -->
+        <div class="orbital-stage">
+          <div class="orbital-rings-wrap">
+            <svg class="orbital-ring-svg" viewBox="0 0 370 370" fill="none">
+              <circle cx="185" cy="185" r="172" stroke="rgba(0,113,227,0.16)" stroke-width="1.5" stroke-dasharray="4 6" />
+              <circle cx="185" cy="185" r="144" stroke="rgba(0,0,0,0.06)" stroke-width="1" />
+            </svg>
+
+            <!-- Primary Central Circular Cutout -->
+            <div class="circle-cutout hero-main-circle" onclick="openPhotoLightbox(document.getElementById('heroMainImg').getAttribute('data-photo-key'))">
+              <img id="heroMainImg" data-photo-key="p4_yard" alt="Madhur Electricals Field Engineering" />
+            </div>
+
+            <!-- 3 Orbiting Circular Satellite Cutouts -->
+            <div class="circle-cutout hero-satellite-circle sat-1" onclick="openPhotoLightbox(document.getElementById('heroSat1Img').getAttribute('data-photo-key'))">
+              <img id="heroSat1Img" data-photo-key="p2_md" alt="Managing Director" />
+            </div>
+            <div class="circle-cutout hero-satellite-circle sat-2" onclick="openPhotoLightbox(document.getElementById('heroSat2Img').getAttribute('data-photo-key'))">
+              <img id="heroSat2Img" data-photo-key="p4_omicron" alt="OMICRON Relay Testing" />
+            </div>
+            <div class="circle-cutout hero-satellite-circle sat-3" onclick="openPhotoLightbox(document.getElementById('heroSat3Img').getAttribute('data-photo-key'))">
+              <img id="heroSat3Img" data-photo-key="p6_scada" alt="ABB SSC600 Automation" />
+            </div>
+          </div>
+
+          <div class="orbital-caption-bar">
+            <div class="orbital-caption-text">
+              <span class="eyebrow" id="heroOrbitEyebrow">PAGE 04 · OUTDOOR EHV SUBSTATION</span>
+              <h4 id="heroOrbitTitle">440V to 220kV Switchyard Testing &amp; Commissioning</h4>
+            </div>
+            <div class="orbital-dots" id="orbitalDots"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY METRICS BENTO -->
+    <section class="metrics-strip">
+      <div class="container metrics-bento">
+        <div class="metric-card">
+          <div class="metric-val">1999</div>
+          <div class="metric-label">25+ Years of Excellence</div>
+          <div class="metric-sub">Trusted across utilities, steel, wind &amp; refineries</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">220 kV</div>
+          <div class="metric-label">440V to 220kV Spectrum</div>
+          <div class="metric-sub">LT, HT &amp; Extra High Voltage substations</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">62+</div>
+          <div class="metric-label">In-House Technical Force</div>
+          <div class="metric-sub">Engineers, supervisors, SWGR specialists &amp; ITI crew</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">25 Kits</div>
+          <div class="metric-label">Calibrated Testing Lab</div>
+          <div class="metric-sub">100kV Oil BDV, 35kV HV, VIDAR &amp; injection sets</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP & VISION (CIRCULAR MD PORTRAIT) -->
+    <section class="section-block" id="leadership">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">LEADERSHIP &amp; CORPORATE PHILOSOPHY</span>
+          <h2 class="section-title">Pioneering serviceability.<br />Ensuring absolute reliability.</h2>
+          <p class="section-desc">
+            Backed by a young, enthusiastic, and experienced team of engineers and technicians executing complex switchgear and substation mandates across India.
+          </p>
+        </div>
+
+        <div class="leadership-bento">
+          <!-- Managing Director Card -->
+          <div class="md-card">
+            <div>
+              <div class="md-top">
+                <div class="circle-cutout md-portrait-circle" onclick="openPhotoLightbox('p2_md')">
+                  <img data-photo-key="p2_md" alt="Prakash Patil — Managing Director, Madhur Electricals" />
+                </div>
+                <div class="md-meta">
+                  <span class="role">A Message from Our Managing Director</span>
+                  <h3>Prakash Patil</h3>
+                  <span class="exp-tag">Managing Director · Madhur Electricals</span>
+                </div>
+              </div>
+
+              <blockquote class="md-quote">
+                “For over two decades, Madhur Electricals has been dedicated to powering your success by ensuring the absolute safety and reliability of your electrical infrastructure. We are more than just a service provider; we are your dedicated partners in electrical excellence, committed to delivering precise testing, expert maintenance, and trusted consulting. Thank you for relying on our expertise to keep your critical systems robust and compliant.”
+              </blockquote>
+            </div>
+
+            <div class="md-pillars">
+              <div class="md-pillar-box">
+                <h5>Core Focus</h5>
+                <p>Ensuring optimal performance, safety, and reliability of critical electrical infrastructure across LV, MV, HV, and EHV networks.</p>
+              </div>
+              <div class="md-pillar-box">
+                <h5>Our Commitment</h5>
+                <p>Providing informed solutions, technical guidance, and reliable execution while upholding the highest standards of safety and quality.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vision & 6 Core Values Card -->
+          <div class="vision-card">
+            <div class="vision-box">
+              <span class="tag">CORPORATE VISION</span>
+              <p>
+                “To pioneer the safe and sustainable advancement of power infrastructure through our expertise in HT &amp; LT switchgear services, ensuring uncompromising safety, environmental responsibility, and operational excellence for a brighter, more sustainable future.”
+              </p>
+            </div>
+
+            <div>
+              <span class="section-eyebrow" style="margin-bottom:12px;">SIX CORE VALUES</span>
+              <div class="values-grid">
+                <div class="value-chip"><span class="v-dot"></span>Passionate &amp; Great Attitude</div>
+                <div class="value-chip"><span class="v-dot"></span>Be a Problem-Solver</div>
+                <div class="value-chip"><span class="v-dot"></span>Be Knowledgeable</div>
+                <div class="value-chip"><span class="v-dot"></span>Be Service-Hearted</div>
+                <div class="value-chip"><span class="v-dot"></span>Strive for Excellence</div>
+                <div class="value-chip"><span class="v-dot"></span>Uncompromising Integrity</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Supported OEMs Bar -->
+        <div class="oem-bar">
+          <span class="oem-bar-label">Multi-Vendor Switchgear &amp; Relay OEM Expertise</span>
+          <div class="oem-tags">
+            <span class="oem-badge">SIEMENS</span>
+            <span class="oem-badge">ABB</span>
+            <span class="oem-badge">SCHNEIDER ELECTRIC</span>
+            <span class="oem-badge">L&amp;T</span>
+            <span class="oem-badge">CGL</span>
+            <span class="oem-badge">BHEL</span>
+            <span class="oem-badge">JYOTI</span>
+            <span class="oem-badge">AREVA</span>
+            <span class="oem-badge">ALSTOM</span>
+            <span class="oem-badge">GE</span>
+            <span class="oem-badge">ENGLISH ELECTRIC</span>
+            <span class="oem-badge">EASUN REYROLLE</span>
+            <span class="oem-badge">ASHIDA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE EXPERTISE — 6 APPLE BENTO CARDS WITH CIRCULAR PHOTO LENSES -->
+    <section class="section-block" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">END-TO-END ELECTRICAL ENGINEERING</span>
+          <h2 class="section-title">Full-spectrum substation,<br />relay &amp; switchgear mastery.</h2>
+          <p class="section-desc">
+            From 440V ACB retrofitting to 220kV EHV switchyard commissioning, IEC 61850 GOOSE engineering, and round-the-clock AMC operations.
+          </p>
+        </div>
+
+        <div class="filter-pills-row">
+          <button class="filter-pill active" data-service-filter="all">All Capabilities (06)</button>
+          <button class="filter-pill" data-service-filter="substation">Outdoor &amp; Indoor Substations</button>
+          <button class="filter-pill" data-service-filter="protection">Protection Relays &amp; Schemes</button>
+          <button class="filter-pill" data-service-filter="amc">24/7 EHV Substation AMC</button>
+          <button class="filter-pill" data-service-filter="manpower">FAT &amp; Manpower Outsourcing</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- APPLE PRO DARK SECTION — 25 CALIBRATED TESTING EQUIPMENTS -->
+    <section class="dark-pro-section" id="test-lab">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CALIBRATED DIAGNOSTIC FLEET · PAGE 07</span>
+          <h2 class="section-title">25 precision testing instruments.<br />Calibrated for zero-margin accuracy.</h2>
+          <p class="section-desc">
+            Every diagnostic kit utilized during erection, commissioning, overhauling, and maintenance of HT &amp; LT switchgears is periodically calibrated to stringent national standards.
+          </p>
+        </div>
+
+        <!-- 4 Circular Dark Pro Hardware Highlights -->
+        <div class="lab-showcase-row">
+          <div class="lab-circle-card" onclick="openPhotoLightbox('p7_dual')">
+            <div class="circle-cutout lab-circle-photo">
+              <img data-photo-key="p7_dual" alt="Primary & Secondary Injection Workstation" />
+            </div>
+            <h4>Primary &amp; Secondary Injection</h4>
+            <p>04 Primary Kits · 01 Secondary Kit · 05 Timers</p>
+          </div>
+          <div class="lab-circle-card" onclick="openPhotoLightbox('p7_hv')">
+            <div class="circle-cutout lab-circle-photo">
+              <img data-photo-key="p7_hv" alt="35kV High Voltage Dielectric Test Set" />
+            </div>
+            <h4>35kV HV &amp; 100kV Oil BDV</h4>
+            <p>Dielectric withstand, 5kV/1kV Meggers &amp; Trafo kits</p>
+          </div>
+          <div class="lab-circle-card" onclick="openPhotoLightbox('p5_abbkit')">
+            <div class="circle-cutout lab-circle-photo">
+              <img data-photo-key="p5_abbkit" alt="ABB Ekip T&P & Siemens Sentron WL Kits" />
+            </div>
+            <h4>OEM Breaker Diagnostic Kits</h4>
+            <p>ABB Ekip T&amp;P, Siemens Sentron WL &amp; VIDAR tester</p>
+          </div>
+          <div class="lab-circle-card" onclick="openPhotoLightbox('p7_tools')">
+            <div class="circle-cutout lab-circle-photo">
+              <img data-photo-key="p7_tools" alt="Insulated Field Overhauling Tool Kit" />
+            </div>
+            <h4>Field Overhauling Tooling</h4>
+            <p>4 CRM Kits, SF6 leak detectors &amp; Bosch impact tools</p>
+          </div>
+        </div>
+
+        <div class="lab-controls">
+          <div class="dark-filter-pills">
+            <button class="dark-pill active" data-equip-filter="all">All 25 Categories (48+ Units)</button>
+            <button class="dark-pill" data-equip-filter="breaker">Circuit Breaker &amp; OEM Kits</button>
+            <button class="dark-pill" data-equip-filter="relay">Relay &amp; CT/PT Injection</button>
+            <button class="dark-pill" data-equip-filter="transformer">Transformer &amp; 100kV Oil</button>
+            <button class="dark-pill" data-equip-filter="insulation">HV, Meggers &amp; Earth</button>
+            <button class="dark-pill" data-equip-filter="meters">Precision Meters</button>
+          </div>
+          <input type="text" id="equipSearchInput" class="dark-search-input" placeholder="Filter 25 instruments (e.g. VIDAR, 100 kV, Megger)..." />
+        </div>
+
+        <div class="equipment-grid" id="equipmentGrid"></div>
+      </div>
+    </section>
+
+    <!-- 62-MEMBER TECHNICAL WORKFORCE & ADAPTABILITY -->
+    <section class="section-block" id="workforce">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">TEAM COLLABORATION &amp; ADAPTABILITY · PAGE 05 &amp; 06</span>
+          <h2 class="section-title">62 specialized electrical professionals.<br />Ready for 24-hour EHV deployment.</h2>
+          <p class="section-desc">
+            Entrusted with Annual Maintenance Contracts (AMC) of 33/220kV Extra High Voltage substations for Suzlon, Enercon, Inox Wind, JSW Wind, Nayara Energy, and AM/NS India.
+          </p>
+        </div>
+
+        <div class="workforce-bento">
+          <div class="workforce-visual-card">
+            <div>
+              <div class="workforce-circles-duo">
+                <div class="circle-cutout wf-circle-lg" onclick="openPhotoLightbox('p5_crew')">
+                  <img data-photo-key="p5_crew" alt="Madhur Electricals Relay Testing Engineers" />
+                </div>
+                <div class="circle-cutout wf-circle-sm" onclick="openPhotoLightbox('p6_plc')">
+                  <img data-photo-key="p6_plc" alt="Control Panel Wiring & Assembly" />
+                </div>
+                <div class="circle-cutout wf-circle-sm" onclick="openPhotoLightbox('p3_transit')">
+                  <img data-photo-key="p3_transit" alt="On-Site Engineering Mobility" />
+                </div>
+              </div>
+              <h3 style="font-size:22px;font-weight:800;margin-bottom:10px;">Critical Spares Inventory &amp; Rapid Breakdown Response</h3>
+              <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.6;">
+                We maintain a dedicated stock of OEM-recommended critical switchgear spares, consumable parts, and new panels/equipment at our MIDC Ambad Works (near Siemens Ltd., Nashik) to eliminate downtime during emergency breakdowns.
+              </p>
+            </div>
+            <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border-hairline);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:13px;font-weight:700;color:var(--accent-blue);">TOTAL IN-HOUSE TECHNICAL STRENGTH</span>
+              <span style="font-family:var(--font-mono);font-size:24px;font-weight:800;">62 PERSONNEL</span>
+            </div>
+          </div>
+
+          <div class="workforce-bars-card" id="workforceBars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL 16 CIRCULAR BROCHURE PHOTOGRAPHS ARCHIVE -->
+    <section class="section-block" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">ORIGINAL BROCHURE VISUAL ARCHIVE · PAGES 02 TO 09</span>
+          <h2 class="section-title">Every brochure photograph.<br />Framed in precision circular lenses.</h2>
+          <p class="section-desc">
+            Click any circular lens below to inspect the high-resolution photograph extracted directly from the Madhur Electricals company profile.
+          </p>
+        </div>
+
+        <div class="circular-gallery-grid" id="circularGalleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 28 ESTEEMED CLIENT REFERENCES -->
+    <section class="section-block" id="clients">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CLIENT REFERENCES · PAGE 08</span>
+          <h2 class="section-title">Trusted by India’s leading<br />utilities, steel plants &amp; wind leaders.</h2>
+          <p class="section-desc">
+            Delivering tailored erection, commissioning, overhauling, and EHV AMC solutions across state transmission grids, refineries, and heavy manufacturing.
+          </p>
+        </div>
+
+        <div class="clients-grid" id="clientsGrid"></div>
+      </div>
+    </section>
+
+    <!-- STATUTORY REGISTRATIONS & CONTACT -->
+    <section class="section-block" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">TRUST, COMPLIANCE &amp; COLLABORATION · PAGE 01 &amp; 09</span>
+          <h2 class="section-title">Ready for vendor registration<br />and 24/7 site deployment.</h2>
+          <p class="section-desc">
+            Click any registration badge to copy the code directly for vendor onboarding or tender documentation.
+          </p>
+        </div>
+
+        <div class="compliance-contact-grid">
+          <!-- Left: 8 Statutory Registrations -->
+          <div class="bento-panel">
+            <span class="section-eyebrow">STATUTORY &amp; LEGAL REGISTRATIONS (CLICK TO COPY)</span>
+            <h3 style="font-size:22px;font-weight:800;margin-bottom:6px;">Licensed &amp; Fully Compliant</h3>
+            <p style="font-size:13.5px;color:var(--text-secondary);">All statutory registrations verified as per Page 09 of the official company profile.</p>
+            <div class="reg-list" id="regList"></div>
+          </div>
+
+          <!-- Right: Nashik Head Office & MIDC Ambad Works -->
+          <div class="bento-panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;">
+              <div>
+                <span class="section-eyebrow">DIRECT ENGINEERING DESK</span>
+                <h3 style="font-size:22px;font-weight:800;">Connect with Madhur Electricals</h3>
+              </div>
+              <div class="circle-cutout" style="width:68px;height:68px;" onclick="openPhotoLightbox('p3_bay')">
+                <img data-photo-key="p3_bay" alt="11kV Switchgear Bay" />
+              </div>
+            </div>
+
+            <div class="location-cards">
+              <div class="loc-box">
+                <span class="badge">HEAD OFFICE · NASHIK</span>
+                <h4>Madhur Electricals H.O.</h4>
+                <p>03, Samrat Apt., Ashwin Nagar, Nashik — 422009, Maharashtra, India</p>
+              </div>
+              <div class="loc-box">
+                <span class="badge">INDUSTRIAL WORKS &amp; TESTING LAB · MIDC AMBAD</span>
+                <h4>Madhur Electricals Works</h4>
+                <p>C-3/1, Near SIEMENS Ltd., MIDC Ambad, Nashik — 422010, Maharashtra, India</p>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <a href="tel:+919881100748" class="btn btn-primary">Call +91 98811 00748</a>
+              <a href="tel:+917888033662" class="btn btn-dark">Call +91 78880 33662</a>
+              <a href="mailto:madhurelectricals1@gmail.com" class="btn btn-secondary">madhurelectricals1@gmail.com</a>
+              <a href="https://maps.app.goo.gl/6EdewJwR6XMNqk839" target="_blank" rel="noopener" class="btn btn-secondary">Google Maps Pin ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CIRCULAR PHOTO LIGHTBOX MODAL -->
+  <div class="lightbox-backdrop" id="photoLightbox" onclick="if(event.target===this)closePhotoLightbox()">
+    <div class="lightbox-card">
+      <button class="lightbox-close" onclick="closePhotoLightbox()">✕</button>
+      <div class="circle-cutout lightbox-circle">
+        <img id="lightboxImg" src="" alt="Brochure Circular Photograph" />
+      </div>
+      <span class="gallery-page-tag" id="lightboxTag"></span>
+      <h3 id="lightboxTitle" style="font-size:20px;font-weight:800;margin-bottom:8px;"></h3>
+      <p id="lightboxDesc" style="font-size:14px;color:var(--text-secondary);line-height:1.55;"></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Madhur Electricals — Consultants &amp; Engineers</strong> · Powering Progress Since 1999 · Nashik, Maharashtra
+      </div>
+      <div>
+        Govt. Licensed Contractor: <strong>MC-13897</strong> · GST: <strong>AHJPP2285JST001</strong> · Udyam: <strong>UDYAM-MH-23-0101319</strong>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
